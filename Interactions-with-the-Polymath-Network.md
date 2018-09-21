@@ -40,8 +40,9 @@ Steps:
 # Investing in an STO
   1. *TODO: steps*
 
-[polymath-core]: https://github.com/PolymathNetwork/polymath-core#polymath-core
+[polymath-core]: https://github.com/PolymathNetwork/polymath-core
 [polymath-apps]: https://github.com/PolymathNetwork/polymath-apps
 [st-20]: https://github.com/PolymathNetwork/polymath-core#the-st-20-interface
-[smart-contract]: https://en.wikipedia.org/wiki/Smart_contract
-[sto]: https://github.com/PolymathNetwork/polymath-core#deploying-security-token-offerings-network-admin-only
+[smart-contract]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#smart-contract
+[sto]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#sto
+[security token]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#security-token
