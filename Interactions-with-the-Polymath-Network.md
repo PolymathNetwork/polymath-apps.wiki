@@ -2,19 +2,46 @@ A high-level description of how the different interactions with the Polymath Net
 
 # How Polymath works
 Polymath is composed of two big parts:
-  * **[Polymath Network (Back-end)][polymath-core]:** Smart contracts on the [Ethereum](https://ethereum.org/) network which implement Polymath's proposed standard called [ST-20][st-20].
-  * **[Polymath Apps] (Front-end):** WebApps and services that interact with the Polymath Network.
+  * **[Back-end][polymath-core]:** [Smart contracts][smart-contract] on the [Ethereum](https://ethereum.org/) network which implement Polymath's proposed standard called [ST-20][st-20].
+  * **[Front-end][polymath-apps]:** WebApps and services that interact with the back-end.
 
-**The Back-end** lives inside the [polymath-core][polymath-core] repository, which holds all the [smart contracts][smart-contract] that implement the logic of the network. Contracts themselves are compliant with Ethereum's token standard, [ERC-20]. *confirm: is ST-20 an extension of ERC-20?*
+**The Back-end** lives inside the [polymath-core][polymath-core] repository, which holds all the smart contracts that implement the logic of the network. Smart contracts themselves are compliant with Ethereum's token standard, [ERC-20](). *confirm: is ST-20 an extension of ERC-20?*
 
-**The Front-end** is composed of different web apps and services that exist outside the blockchain and its main goal is to provide a way to interact with [the Back-end][polymath-core]. Theoretically speaking, one could never use the [Front-end] and still be able to fully interact with the [the Back-end][polymath-core], for instance, [check this article](https://polymath.zendesk.com/hc/en-us/articles/360008710753-Manually-Creating-a-Security-Token-with-MyEtherWallet) explaining how to do this from [My Ether Wallet](https://www.myetherwallet.com/) (note that the article explains the steps after the ticker has been reserved, but even this can be done manually).
+**The Front-end** is a group of web apps and services that exist outside of the blockchain, their main goal is to provide a way to interact with the back-end. Theoretically speaking, one could completely avoid using the front-end and still be able to fully interact with the back-end. For instance, [check this article](https://polymath.zendesk.com/hc/en-us/articles/360008710753-Manually-Creating-a-Security-Token-with-MyEtherWallet) explaining how to do this from [My Ether Wallet](https://www.myetherwallet.com/) (note that the article explains the steps after the ticker has been reserved, but even this can be done manually).
 
-These are two main interactions with the Polymath Network:
+These are the main interactions with the Polymath Network:
+* [Authenticating](#authenticating)
 * [Create and issue a Security Token (ST)](#creating-a-security-token)
 * [Invest in a Security Token Offering](#investing-in-a-security-token)
 
+# General concepts
+
+- Transactions, signing them, etc
+- Faucet
+
+# Authenticating
+
+Steps:
+  1. *TODO: Define who can do this*
+
+# Creating and Issuing a Security Token
+
+*TODO: Define who can do this*
+
+Steps:
+  1. Reserving a Ticker
+  1. Contacting a Provider (optional) 
+  1. Creating the [Security Token][security-token]
+  1. Whitelisting Addresses *TODO: Is this atomic?, can be re-done post STO Scheduling*
+  1. Minting Security Tokens
+  1. Configuring STO ([Security Token Offering][sto]) *TODO: Attaching modules?*
+  1. Deploying and Scheduling your STO
+
+# Investing in an STO
+  1. *TODO: steps*
 
 [polymath-core]: https://github.com/PolymathNetwork/polymath-core#polymath-core
 [polymath-apps]: https://github.com/PolymathNetwork/polymath-apps
 [st-20]: https://github.com/PolymathNetwork/polymath-core#the-st-20-interface
-[smart-contract]: 
+[smart-contract]: https://en.wikipedia.org/wiki/Smart_contract
+[sto]: https://github.com/PolymathNetwork/polymath-core#deploying-security-token-offerings-network-admin-only
