@@ -21,6 +21,7 @@ These are the main interactions with the Polymath Network:
 
 # Authenticating
 
+
 Steps:
   1. *TODO: Define who can do this*
 
