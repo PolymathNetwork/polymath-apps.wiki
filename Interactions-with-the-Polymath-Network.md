@@ -58,10 +58,10 @@ Virtual objects that exist only in Ethereum's execution environment. They are se
 one contract to another
 
 Main attributes:
-* Sender
-* Recipient
-* Amount of ether to transfer alongside the message
-* Data (optional)
+  * Sender
+  * Recipient
+  * Amount of ether to transfer alongside the message
+  * Data (optional)
 
 
 -------
@@ -73,16 +73,19 @@ Basically: "how do I know you are the address you say you are?"
 The way we authenticate the sender of a request is by sending them a `verificationCode` that the sender must sign and include along with their address. If we can retrieve their address, then we can be certain they are who they say they are.
 
 Current steps:
-  1. Client requests to `Offchain` a string called `typedName`
+  1. Client requests to `Offchain` a string called `typedName`:
     * Right now, value is hardcoded to: `Verification code from the Polymath server`
     * Receives `typedName`
-  1. Client requests a verification code to [Offchain][poly-offchain]
+
+  1. Client requests a verification code to [Offchain][poly-offchain]:
     * Sends it's `address`
     * Receives verification `code`
-  1. Code is signed locally
+
+  1. Code is signed locally:
     * Code is signed by the client using `eth_signTypedData`
     * Details on how this works: [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
-  1. Signed message is sent to Offchain
+
+  1. Signed message is sent to Offchain:
     * Sends `code`, `address` and `sig (signature)` 
     * Offchain based on these paremeters and signature retrieves the address that signed the message
     * If the address retrieved matches the one sent by the client, then the client is who it says it is
@@ -93,7 +96,7 @@ Current steps:
 For simplicity, we will call the user trying to issue a Security Token the "issuer"
 
 Steps: 
-  1. Reserving a Ticker
+  1. [Reserving a Ticker](#reserving-a-ticker)
   1. Contacting a Provider (optional) 
   1. Creating the [Security Token][security-token]
   1. Whitelisting Addresses *TODO: Is this atomic?, can be re-done post STO Scheduling*
@@ -107,12 +110,12 @@ The first step a user must go through is reserving a the Security Token's symbol
 The contract that deals with ticker reservations is the `TickerRegistry`.
 
 Current steps:
-1. Approving `POLY` spend:
-  * Call `TickerRegistry.registrationFee()` to get what the cost of registering a ticker is.
-  * Call the `TickerRegistry.approve()` method to set the required `POLY` `allowance`. [Learn about approve and allowance]()
-  * *TODO: IPFS stuff*
-  * *TODO: Geting past TickerRegistry events from blockchain*
-  * Call the `TickerRegistry.registerTicker` with:
+  1. Approving `POLY` spend:
+  1. Call `TickerRegistry.registrationFee()` to get what the cost of registering a ticker is.
+  1. Call the `TickerRegistry.approve()` method to set the required `POLY` `allowance`. [Learn about approve and allowance]()
+  1. *TODO: IPFS stuff*
+  1. *TODO: Geting past TickerRegistry events from blockchain*
+  1. Call the `TickerRegistry.registerTicker` with:
     - `address`: The issuer's address
     - `ticker`: The ticker to reserve (example: "FOO")
     - `name`: The name of the token (example: "Foo Corp")
