@@ -66,11 +66,11 @@ Main attributes:
 
 -------
 
-# Authenticating
+# Authenticating with Offchain
 This process allows off-chain services to verify the identity of a request's sender.
 Basically: "how do I know you are the address you say you are?"
 
-*TODO: Add diagram*
+The way we authenticate the sender of a request is by sending them a `verificationCode` that the sender must sign and include along with their address. If we can retrieve their address, then we can be certain they are who they say they are.
 
 Current steps:
 1. Client requests to `Offchain` a string called `typedName`
@@ -86,14 +86,11 @@ Current steps:
   * Sends `code`, `address` and `sig (signature)` 
   * Offchain based on these paremeters and signature retrieves the address that signed the message
   * If the address retrieved matches the one sent by the client, then the client is who it says it is
-  * NOTE: This step of the process could generate an actual session and send it to the client to avoid
-    re-signing on every request
-  * NOTE 2: Is generating a code even necessary then? Evaluate.
-
+  * NOTE: We could be avoiding having to sign new codes again. 
 
 # Creating and Issuing a Security Token
 
-*TODO: Define who can do this*
+For simplicity, we will call the user trying to issue a Security Token the "issuer"
 
 Steps: 
   1. Reserving a Ticker
@@ -103,6 +100,24 @@ Steps:
   1. Minting Security Tokens
   1. Configuring STO ([Security Token Offering][sto]) *TODO: Attaching modules?*
   1. Deploying and Scheduling your STO
+
+## Reserving a Ticker
+The first step a user must go through is reserving a the Security Token's symbol or "ticker". This is a unique identifier for the Security Token in the network. Once the ticker reservation goes through, the ticker will be reserved for a certain amount of days. After this period if the token is not deployed, it will be released and available for anyone to reserve again.
+
+The contract that deals with ticker reservations is the `TickerRegistry`.
+
+Current steps:
+1. Approving `POLY` spend:
+  * Call `TickerRegistry.registrationFee()` to get what the cost of registering a ticker is.
+  * Call the `TickerRegistry.approve()` method to set the required `POLY` `allowance`. [Learn about approve and allowance]()
+  * *TODO: IPFS stuff*
+  * *TODO: Geting past TickerRegistry events from blockchain*
+  * Call the `TickerRegistry.registerTicker` with:
+    - `address`: The issuer's address
+    - `ticker`: The ticker to reserve (example: "FOO")
+    - `name`: The name of the token (example: "Foo Corp")
+    - `swarmhash`: Pending.
+
 
 # Investing in an STO
   1. *TODO: steps*
