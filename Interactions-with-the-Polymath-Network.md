@@ -16,8 +16,54 @@ These are the main interactions with the Polymath Network:
 
 # General concepts
 
+- Accounts
+- Contracts
 - Transactions, signing them, etc
 - Faucet
+
+## Contracts
+Autonomous agents that run pieces of code when they receive a message/transaction
+
+## Accounts
+Has the following attributes:
+- Nonce: Counter used to make sure each transaction is only processed once
+- Balance: Account's current ether balance
+- Contract code: ? (if present)
+- Storage: ?
+
+**Externally-owned accounts: (User accounts)**
+- Has no code
+- One can only send messages from this type of accounts by creating and signing a transactions
+
+**Contract-owned accounts: (Controlled by code)**
+
+- Its code activates any time it receives a message / transaction
+- Incur a cost whenever you use them
+- Can read/write to internal storage
+- Send messages
+
+
+
+## Transaction 
+Signed data package that stores a message to be sent from an Externally-owned Account
+
+Main attributes:
+- Recipient
+- Signature identifying the sender
+- Amount of Ether to transfer from sender to recipient
+
+## Gas
+Cost of executing a transaction, proportional to resources consumed by the transaction
+
+## Message
+Virtual objects that exist only in Ethereum's execution environment. They are sent from
+one contract to another
+
+Main attributes:
+* Sender
+* Recipient
+* Amount of ether to transfer alongside the message
+* Data (optional)
 
 # Authenticating
 
