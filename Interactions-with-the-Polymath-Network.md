@@ -107,7 +107,7 @@ Steps:
 ## Reserving a Ticker
 The first step a user must go through is reserving a the Security Token's symbol or "ticker". This is a unique identifier for the Security Token in the network. Once the ticker reservation goes through, the ticker will be reserved for a certain amount of days. After this period if the token is not deployed, it will be released and available for anyone to reserve again.
 
-The contract that deals with ticker reservations is the `TickerRegistry`.
+The contract that deals with ticker reservations is the `TickerRegistry`. When `SecurityTokenRegistry` receives a request to issue a Security Token, it will check if the ticker exists in the `TickerRegistry` and was reserved by the requester's address.
 
 Current steps:
   1. Approving `POLY` spend:
