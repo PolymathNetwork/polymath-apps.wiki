@@ -73,20 +73,20 @@ Basically: "how do I know you are the address you say you are?"
 The way we authenticate the sender of a request is by sending them a `verificationCode` that the sender must sign and include along with their address. If we can retrieve their address, then we can be certain they are who they say they are.
 
 Current steps:
-1. Client requests to `Offchain` a string called `typedName`
-  * Right now, value is hardcoded to: `Verification code from the Polymath server`
-  * Receives `typedName`
-1. Client requests a verification code to [Offchain][poly-offchain]
-  * Sends it's `address`
-  * Receives verification `code`
-1. Code is signed locally
-  * Code is signed by the client using `eth_signTypedData`
-  * Details on how this works: [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
-1. Signed message is sent to Offchain
-  * Sends `code`, `address` and `sig (signature)` 
-  * Offchain based on these paremeters and signature retrieves the address that signed the message
-  * If the address retrieved matches the one sent by the client, then the client is who it says it is
-  * NOTE: We could be avoiding having to sign new codes again. 
+  1. Client requests to `Offchain` a string called `typedName`
+    * Right now, value is hardcoded to: `Verification code from the Polymath server`
+    * Receives `typedName`
+  1. Client requests a verification code to [Offchain][poly-offchain]
+    * Sends it's `address`
+    * Receives verification `code`
+  1. Code is signed locally
+    * Code is signed by the client using `eth_signTypedData`
+    * Details on how this works: [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
+  1. Signed message is sent to Offchain
+    * Sends `code`, `address` and `sig (signature)` 
+    * Offchain based on these paremeters and signature retrieves the address that signed the message
+    * If the address retrieved matches the one sent by the client, then the client is who it says it is
+    * NOTE: We could be avoiding having to sign new codes again. 
 
 # Creating and Issuing a Security Token
 
