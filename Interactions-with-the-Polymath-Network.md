@@ -42,8 +42,6 @@ Has the following attributes:
 - Can read/write to internal storage
 - Send messages
 
-
-
 ## Transaction 
 Signed data package that stores a message to be sent from an Externally-owned Account
 
@@ -65,17 +63,39 @@ Main attributes:
 * Amount of ether to transfer alongside the message
 * Data (optional)
 
+
+-------
+
 # Authenticating
+This process allows off-chain services to verify the identity of a request's sender.
+Basically: "how do I know you are the address you say you are?"
 
+*TODO: Add diagram*
 
-Steps:
-  1. *TODO: Define who can do this*
+Current steps:
+1. Client requests to `Offchain` a string called `typedName`
+  * Right now, value is hardcoded to: `Verification code from the Polymath server`
+  * Receives `typedName`
+1. Client requests a verification code to [Offchain][poly-offchain]
+  * Sends it's `address`
+  * Receives verification `code`
+1. Code is signed locally
+  * Code is signed by the client using `eth_signTypedData`
+  * Details on how this works: [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
+1. Signed message is sent to Offchain
+  * Sends `code`, `address` and `sig (signature)` 
+  * Offchain based on these paremeters and signature retrieves the address that signed the message
+  * If the address retrieved matches the one sent by the client, then the client is who it says it is
+  * NOTE: This step of the process could generate an actual session and send it to the client to avoid
+    re-signing on every request
+  * NOTE 2: Is generating a code even necessary then? Evaluate.
+
 
 # Creating and Issuing a Security Token
 
 *TODO: Define who can do this*
 
-Steps:
+Steps: 
   1. Reserving a Ticker
   1. Contacting a Provider (optional) 
   1. Creating the [Security Token][security-token]
