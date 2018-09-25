@@ -33,6 +33,7 @@ Props:
 - guide: Component to display when connection failed
 - networks: Array of network ids that are supported?
   * This is passed to the `init` action dispatcher
+- children: Array of components to render when the connection is set
 
 ## Networks
 Exports utility function to get websocket url and vanity name associated to a network id
