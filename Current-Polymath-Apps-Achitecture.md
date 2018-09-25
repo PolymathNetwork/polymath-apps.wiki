@@ -5,19 +5,19 @@ Starting on September 2018, we began migrating to a monorepo structure using [Ya
 
 # Apps and Packages
 
-## Issuer (App)
+## Issuer *(App)*
 
 App for creating, configuring and issuing Security Tokens.
 
 *Webapp, client-only, [Create React App, ejected](cra)*
 
-## Investor (App)
+## Investor *(App)*
 
 Template project for issuers to host their own page to offer their STO. Right now it is expected that the user clones the repository and sets it up.
 
 *Webapp, client-only, [Create React App, ejected](cra)*
 
-## Offchain (App)
+## Offchain *(App)*
 
 Service that deals with processes done outside the blockchain.
 
@@ -27,20 +27,20 @@ Currently deals with:
 
 *Service, Nodejs*
 
-## UI (Package)
+## UI *(public package)*
 
 It seems to have been originally intended to store shared React Components, current state though
 is tightly coupled with `issuer`
 
 *Client package*
 
-## Auth (Package)
+## Auth *public package*
 
 Exports a component that deals with authorization? *TODO: confirm*
 
 *Client package*
 
-## JS (Package)
+## JS *(public package)*
 
 Utility package that attempts to simplify interaction with the Smart Contracts. It is right now working as
 a web3.js wrapper. 
@@ -52,7 +52,7 @@ abstraction/compatibility layer to be beneficial
 
 *Isomorphic package*
 
-## Shared
+## Shared *(private package)*
 
 Package new to the monorepo, this was added to provide a place for shared code across packages.
 
