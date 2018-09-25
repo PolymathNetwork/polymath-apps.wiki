@@ -73,9 +73,10 @@ Basically: "how do I know you are the address you say you are?"
 The way we authenticate the sender of a request is by sending them a `verificationCode` that the sender must sign and include along with their address. If we can retrieve their address, then we can be certain they are who they say they are.
 
 Current steps:
+
   1. Client requests to `Offchain` a string called `typedName`:
-    * Right now, value is hardcoded to: `Verification code from the Polymath server`
-    * Receives `typedName`
+    - Right now, value is hardcoded to: `Verification code from the Polymath server`
+    -Receives `typedName`
 
   1. Client requests a verification code to [Offchain][poly-offchain]:
     * Sends it's `address`
