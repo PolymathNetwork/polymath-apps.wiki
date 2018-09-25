@@ -74,19 +74,13 @@ The way we authenticate the sender of a request is by sending them a `verificati
 
 Current steps:
 
-  1. Client requests to `Offchain` a string called `typedName`:
-    - Right now, value is hardcoded to: `Verification code from the Polymath server`
-    -Receives `typedName`
+1. Client requests to `Offchain` a string called `typedName`:
+    * Right now, value is hardcoded to: `Verification code from Polymath server`
+1. Client requests verification code to [Offchain][poly-offchain]
+1. Code is signed locally
+    * Code is signed by the client using `eth_signTypedData, for more info read [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
 
-  1. Client requests a verification code to [Offchain][poly-offchain]:
-    * Sends it's `address`
-    * Receives verification `code`
-
-  1. Code is signed locally:
-    * Code is signed by the client using `eth_signTypedData`
-    * Details on how this works: [EIP-712](https://ethereum-magicians.org/t/eip-712-eth-signtypeddata-as-a-standard-for-machine-verifiable-and-human-readable-typed-data-signing/397)
-
-  1. Signed message is sent to Offchain:
+1. Signed message is sent to Offchain:
     * Sends `code`, `address` and `sig (signature)` 
     * Offchain based on these paremeters and signature retrieves the address that signed the message
     * If the address retrieved matches the one sent by the client, then the client is who it says it is
