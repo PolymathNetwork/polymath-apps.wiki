@@ -13,8 +13,8 @@ Index:
 a web3.js wrapper.
 * [@polymathnetwork/ui](#ui) (Package): It seems to have been originally intended to store shared React Components, current state though
 is tightly coupled with [issuer][#issuer].
-* [@polymathnetwork/auth](#auth): Package
+* [@polymathnetwork/auth][auth]: Package
 * [@polymathnetwork/shared](#shared) (Private package): Package new to the monorepo, this was added to provide a place for shared code across packages.
 It is also providing a fixed state of the **contracts' artifacts** and the **local blockchain** to avoid environment inconsistencies. These must be re-generated if the dependency to `polymath-core` is changed.
 
-[#auth]: https://github.com/PolymathNetwork/polymath-apps/wiki/Current-Architecture:-Polymath-Auth
+[auth]: https://github.com/PolymathNetwork/polymath-apps/wiki/Current-Architecture:-Polymath-Auth
