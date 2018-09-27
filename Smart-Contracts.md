@@ -2,52 +2,50 @@ The following document describes the smart contracts the Front-End interacts wit
 
 *Note (Sept, 2018): At this point in time it is only documenting the methods and properties that are used by the Front-End*
 
-# Contracts
-
-## PolyToken
+# PolyToken
 
 The smart contract for the POLY token. It implements the [ERC20](https://en.wikipedia.org/wiki/ERC-20) interface along with other methods.
 
-### Methods
+## Methods
 
-#### allowance
+### allowance
 
 *ERC20*
 Gets the amount of tokens `owner` is allowing `spender` to spend on their behalf. See [approve()](#approve)
 
 `(owner: Address, spender: Address) => allowance: Number`
 
-#### balanceOf
+### balanceOf
 
 *ERC20*
 Gets the amount of tokens `owner` has in their account
 
 `(owner: Address) => balance: Number`
 
-#### transfer
+### transfer
 
 *ERC20*
 Transfers `amount` of tokens from the address who called the method to `to`
 
 `(to: Address, amount: Number) => Success: boolean`
 
-#### approve
+### approve
 
 *ERC20*
 Sets the `amount` of tokens the message sender allows `spender` to spend on their behalf
 
 `(spender: Address, amount: Number) => Success: boolean`
 
-### Events
+## Events
 
-#### Transfer
+### Transfer
 When [transfer()](#transfer) or [transferFrom()](#transferFrom) are executed
 
 Values:
 * `from:Address`
 * `to:Address`
 
-#### Approval
+### Approval
 When an `owner` sets an `allowance` for a `spender`
 
 Values:
@@ -55,7 +53,7 @@ Values:
 * `spender:Address`
 * `value:Number`: Amount of tokens allowed
 
-### Unused but worth mentioning methods
+## Unused but worth mentioning methods
 * increaseApproval
 * decreaseApproval
 
