@@ -9,7 +9,7 @@ The following document describes the smart contracts the Front-End interacts wit
 The following properties and methods are available in every contract
 
 ```js
-Contract PolyToken {
+PolyToken: Contract = {
   name: String = 'Polymath' // Name of the token
   symbol: String = 'POLY' // Symbol of the token
   decimals: Uint8 = 18 // Number of decimals the token supports (TODO: Confirm)
@@ -25,13 +25,13 @@ Contract PolyToken {
 }
 
 // When a transfer from one address to another is executed
-Event Transfer {
+Transfer: Event = {
   from: Address
   to: Address
   value: Uint256
 }
 // When an address approves an allowance
-Event Approval {
+Transfer: Event = {
   owner: Address
   spender: Address
   value: Uint256
