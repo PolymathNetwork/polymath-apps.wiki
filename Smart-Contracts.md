@@ -2,6 +2,8 @@ The following document describes the smart contracts the Front-End interacts wit
 
 *Note (Sept, 2018): At this point in time this document is only describing the methods and properties that are used by the Front-End*
 
+**NOTE: This document represents the relevant public APIs of each smart Contract using code**
+
 # Types
 *TODO: Explain types from-to JS*
 
