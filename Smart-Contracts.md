@@ -67,3 +67,13 @@ Event LogRegisterTicker {
   _timestamp: Uint256
 }
 ```
+
+# CappedSTOFactory
+Factory for deploying a CappedSTOModule.
+*TODO: Define CappedSTO*
+
+class CappedSTOFactory {
+  // Cost to deploy this STO module
+  setupCost: Uint256
+}
+
