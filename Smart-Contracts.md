@@ -8,7 +8,7 @@ The following document describes the smart contracts the Front-End interacts wit
 # General
 The following properties and methods are available in every contract
 
-```js
+```ts
 class PolyToken {
   name: String = 'Polymath' // Name of the token
   symbol: String = 'POLY' // Symbol of the token
@@ -72,8 +72,9 @@ Event LogRegisterTicker {
 Factory for deploying a CappedSTOModule.
 *TODO: Define CappedSTO*
 
+```ts
 class CappedSTOFactory {
   // Cost to deploy this STO module
   setupCost: Uint256
 }
-
+```
