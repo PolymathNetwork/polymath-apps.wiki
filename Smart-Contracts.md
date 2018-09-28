@@ -9,72 +9,34 @@ The following document describes the smart contracts the Front-End interacts wit
 The following properties and methods are available in every contract
 
 ```js
-Contract {
-  // The address of the Contract
-  address: Address
+Contract PolyToken {
+  name: String = 'Polymath' // Name of the token
+  symbol: String = 'POLY' // Symbol of the token
+  decimals: Uint8 = 18 // Number of decimals the token supports (TODO: Confirm)
+  
+  // Gets the amount of tokens `owner` is allowing `spender` to spend on their behalf
+  allowance(owner: Address, spender: Address): Number
+  // Gets the amount of tokens `owner` has in their account
+  balanceOf(owner: Address): Number
+  // Transfers `amount` of tokens from the address who called the method to `to`
+  transfer(_to: Address, _value: Uint256): Boolean
+  // Sets the `amount` of tokens the message sender allows `spender` to spend on their behalf
+  approve(_spender: Address, _value: Uint256): Boolean
+}
+
+// When a transfer from one address to another is executed
+Event Transfer {
+  from: Address
+  to: Address
+  value: Uint256
+}
+// When an address approves an allowance
+Event Approval {
+  owner: Address
+  spender: Address
+  value: Uint256
 }
 ```
-
-# PolyToken
-
-The smart contract for the POLY token. It implements the [ERC20](https://en.wikipedia.org/wiki/ERC-20) interface along with other methods.
-
-## Methods
-
-### allowance
-
-*ERC20*
-Gets the amount of tokens `owner` is allowing `spender` to spend on their behalf. See [approve()](#approve)
-
-`(owner: Address, spender: Address) => allowance: Number`
-
-### balanceOf
-
-*ERC20*
-Gets the amount of tokens `owner` has in their account
-
-`(owner: Address) => balance: Number`
-
-### transfer
-
-*ERC20*
-Transfers `amount` of tokens from the address who called the method to `to`
-
-`(to: Address, amount: Number) => Success: boolean`
-
-Emits:
-- [Transfer](#transfer)
-
-### approve
-
-*ERC20*
-Sets the `amount` of tokens the message sender allows `spender` to spend on their behalf
-
-`(spender: Address, amount: Number) => Success: boolean`
-
-Emits:
-- [Approval](#approval)
-
-## Unused but worth mentioning methods
-* increaseApproval
-* decreaseApproval
-
-## Events
-
-### Transfer
-When [transfer()](#transfer) or [transferFrom()](#transferFrom) are executed
-
-Values:
-* `from:Address`
-* `to:Address`
-
-### Approval
-When an `owner` sets an `allowance` for a `spender`
-
-Values:
-* `owner:Address`
-* `spender:Address`
-* `value:Number`: Amount of tokens allowed
 
 
 # TickerRegistry
