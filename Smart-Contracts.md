@@ -1,6 +1,19 @@
 The following document describes the smart contracts the Front-End interacts with and how those interactions work.
 
-*Note (Sept, 2018): At this point in time it is only documenting the methods and properties that are used by the Front-End*
+*Note (Sept, 2018): At this point in time this document is only describing the methods and properties that are used by the Front-End*
+
+# Types
+*TODO: Explain types from-to JS*
+
+# General
+The following properties and methods are available in every contract
+
+```js
+Contract {
+  // The address of the Contract
+  address: Address
+}
+```
 
 # PolyToken
 
@@ -103,3 +116,4 @@ Values:
 ## Unused but worth mentioning methods
 * isReserved
 
+# 
