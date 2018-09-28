@@ -1,3 +1,5 @@
+**NOTE: This package has been merged with `polymath-ui`**
+
 # Package's Concerns
 This package manages the network's connection state,
 
