@@ -1,1 +1,1 @@
-**Pending**
+**TODO: Describe the main interactions with the Smart Contracts here**
