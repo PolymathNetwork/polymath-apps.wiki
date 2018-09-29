@@ -73,11 +73,11 @@ This model represents a service provider in the Polymath ecosystem.
 
 ### Sig
 
-#### Functions
+#### Exported functions
 
 ### Emails
 
-#### Functions
+#### Exported functions
 
 ## Routes
 
