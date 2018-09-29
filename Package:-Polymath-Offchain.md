@@ -77,6 +77,8 @@ This model represents a service provider in the Polymath ecosystem.
 
 ### Emails
 
+#### Functions
+
 ## Routes
 
 ### Authentication
@@ -98,6 +100,8 @@ This model represents a service provider in the Polymath ecosystem.
 ### Notices
 
 #### GET /notice/:scope
+
+## Email Components (React)
 
 TODOS:
 
