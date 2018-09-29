@@ -73,7 +73,31 @@ This model represents a service provider in the Polymath ecosystem.
 
 ### Sig
 
-#### Funciones
+#### Functions
+
+### Emails
+
+## Routes
+
+### Authentication
+
+#### GET `/auth/:address`
+
+#### POST `/auth`
+
+### Emails
+
+#### POST /email/new
+
+#### POST /email/confirm
+
+### Providers
+
+#### POST /providers/apply
+
+### Notices
+
+#### GET /notice/:scope
 
 TODOS:
 
