@@ -93,6 +93,7 @@ class CappedSTOFactory {
 
 ## Methods
 
+```
 view function name() => String
 view function totalSupply() => UInt256
 view function decimals() => UInt8
@@ -106,12 +107,14 @@ function approve(_spender: Address, _value: UInt256) => Boolean
 function increaseApproval(_spender: Address, _addedValue: UInt256) => Boolean
 function decreaseApproval(_spender: Address, _subtractedValue: UInt256) => Boolean
 
+```
 ## Events
 
+```
 event Transfer(from: Address, to: Address, value: UInt256)
 event Approval(owner: Address, spender: Address, value: UInt256)
 
-
+```
 
 #TickerRegistry
 
@@ -119,6 +122,7 @@ event Approval(owner: Address, spender: Address, value: UInt256)
 
 ## Methods
 
+```
 view function expiryLimit() => UInt256
 view function registrationFee() => UInt256
 view function tickerRegistry() => Address
@@ -141,8 +145,10 @@ function changePolyRegistrationFee(_registrationFee: UInt256) => void
 function unpause() => void
 function pause() => void
 
+```
 ## Events
 
+```
 event LogRegisterTicker(_owner: Address, _symbol: String, _name: String, _swarmHash: undefined, _timestamp: UInt256)
 event LogChangeExpiryLimit(_oldExpiry: UInt256, _newExpiry: UInt256)
 event LogChangePolyRegistrationFee(_oldFee: UInt256, _newFee: UInt256)
@@ -151,7 +157,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
-
+```
 
 #CappedSTOFactory
 
@@ -159,6 +165,7 @@ event Unpause(_timestamp: UInt256)
 
 ## Methods
 
+```
 view function monthlySubscriptionCost() => UInt256
 function changeFactorySubscriptionFee(_newSubscriptionCost: UInt256) => void
 function changeFactorySetupFee(_newSetupCost: UInt256) => void
@@ -177,8 +184,10 @@ view function getTitle() => String
 view function getInstructions() => String
 view function getTags() => undefined
 
+```
 ## Events
 
+```
 event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
 event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
 event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
@@ -186,7 +195,7 @@ event LogGenerateModuleFromFactory(_module: Address, _moduleName: undefined, _mo
 event OwnershipRenounced(previousOwner: Address)
 event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
-
+```
 
 #CountTransferManagerFactory
 
@@ -194,6 +203,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ## Methods
 
+```
 view function monthlySubscriptionCost() => UInt256
 function changeFactorySubscriptionFee(_newSubscriptionCost: UInt256) => void
 function changeFactorySetupFee(_newSetupCost: UInt256) => void
@@ -212,8 +222,10 @@ view function getTitle() => String
 view function getInstructions() => String
 view function getTags() => undefined
 
+```
 ## Events
 
+```
 event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
 event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
 event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
@@ -221,7 +233,7 @@ event LogGenerateModuleFromFactory(_module: Address, _moduleName: undefined, _mo
 event OwnershipRenounced(previousOwner: Address)
 event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
-
+```
 
 #CountTransferManager
 
@@ -229,6 +241,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ## Methods
 
+```
 view function ADMIN() => undefined
 function unpause() => void
 view function paused() => Boolean
@@ -245,13 +258,15 @@ function getInitFunction() => undefined
 function changeHolderCount(_maxHolderCount: UInt256) => void
 view function getPermissions() => undefined
 
+```
 ## Events
 
+```
 event LogModifyHolderCount(_oldHolderCount: UInt256, _newHolderCount: UInt256)
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
-
+```
 
 #IModuleFactory
 
@@ -259,6 +274,7 @@ event Unpause(_timestamp: UInt256)
 
 ## Methods
 
+```
 view function monthlySubscriptionCost() => UInt256
 view function polyToken() => Address
 function renounceOwnership() => void
@@ -277,8 +293,10 @@ function changeFactorySetupFee(_newSetupCost: UInt256) => void
 function changeFactoryUsageFee(_newUsageCost: UInt256) => void
 function changeFactorySubscriptionFee(_newSubscriptionCost: UInt256) => void
 
+```
 ## Events
 
+```
 event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
 event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
 event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
@@ -286,7 +304,7 @@ event LogGenerateModuleFromFactory(_module: Address, _moduleName: undefined, _mo
 event OwnershipRenounced(previousOwner: Address)
 event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
-
+```
 
 #PercentageTransferManager
 
@@ -294,6 +312,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ## Methods
 
+```
 view function WHITELIST() => undefined
 view function maxHolderPercentage() => UInt256
 function unpause() => void
@@ -313,14 +332,16 @@ function modifyWhitelist(_investor: Address, _valid: Boolean) => void
 function modifyWhitelistMulti(_investors: undefined, _valids: undefined) => void
 view function getPermissions() => undefined
 
+```
 ## Events
 
+```
 event LogModifyHolderPercentage(_oldHolderPercentage: UInt256, _newHolderPercentage: UInt256)
 event LogModifyWhitelist(_investor: Address, _dateAdded: UInt256, _addedBy: Address, _valid: Boolean)
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
-
+```
 
 #PercentageTransferManagerFactory
 
@@ -328,6 +349,7 @@ event Unpause(_timestamp: UInt256)
 
 ## Methods
 
+```
 view function monthlySubscriptionCost() => UInt256
 function changeFactorySubscriptionFee(_newSubscriptionCost: UInt256) => void
 function changeFactorySetupFee(_newSetupCost: UInt256) => void
@@ -346,8 +368,10 @@ view function getTitle() => String
 view function getInstructions() => String
 view function getTags() => undefined
 
+```
 ## Events
 
+```
 event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
 event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
 event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
@@ -355,7 +379,7 @@ event LogGenerateModuleFromFactory(_module: Address, _moduleName: undefined, _mo
 event OwnershipRenounced(previousOwner: Address)
 event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
-
+```
 
 #GeneralPermissionManager
 
@@ -363,6 +387,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ## Methods
 
+```
 view function perms(: Address, : Address, : undefined) => Boolean
 function takeFee(_amount: UInt256) => Boolean
 view function polyToken() => Address
@@ -378,12 +403,14 @@ function changePermission(_delegate: Address, _module: Address, _perm: undefined
 view function getDelegateDetails(_delegate: Address) => undefined
 view function getPermissions() => undefined
 
+```
 ## Events
 
+```
 event LogChangePermission(_delegate: Address, _module: Address, _perm: undefined, _valid: Boolean, _timestamp: UInt256)
 event LogAddPermission(_delegate: Address, _details: undefined, _timestamp: UInt256)
 
-
+```
 
 #SecurityToken
 
@@ -391,6 +418,7 @@ event LogAddPermission(_delegate: Address, _details: undefined, _timestamp: UInt
 
 ## Methods
 
+```
 view function name() => String
 function approve(_spender: Address, _value: UInt256) => Boolean
 view function investorListed(: Address) => Boolean
@@ -454,8 +482,10 @@ function createCheckpoint() => UInt256
 view function totalSupplyAt(_checkpointId: UInt256) => UInt256
 view function balanceOfAt(_investor: Address, _checkpointId: UInt256) => UInt256
 
+```
 ## Events
 
+```
 event LogModuleAdded(_type: UInt8, _name: undefined, _moduleFactory: Address, _module: Address, _moduleCost: UInt256, _budget: UInt256, _timestamp: UInt256)
 event LogUpdateTokenDetails(_oldDetails: String, _newDetails: String)
 event LogGranularityChanged(_oldGranularity: UInt256, _newGranularity: UInt256)
@@ -473,7 +503,7 @@ event Burnt(_burner: Address, _value: UInt256)
 event Approval(owner: Address, spender: Address, value: UInt256)
 event Transfer(from: Address, to: Address, value: UInt256)
 
-
+```
 
 #SecurityTokenRegistry
 
@@ -481,6 +511,7 @@ event Transfer(from: Address, to: Address, value: UInt256)
 
 ## Methods
 
+```
 view function registrationFee() => UInt256
 view function tickerRegistry() => Address
 view function protocolVersion() => undefined
@@ -505,8 +536,10 @@ function changePolyRegistrationFee(_registrationFee: UInt256) => void
 function unpause() => void
 function pause() => void
 
+```
 ## Events
 
+```
 event LogChangePolyRegistrationFee(_oldFee: UInt256, _newFee: UInt256)
 event LogNewSecurityToken(_ticker: String, _securityTokenAddress: Address, _owner: Address)
 event LogAddCustomSecurityToken(_name: String, _symbol: String, _securityToken: Address, _addedAt: UInt256)
@@ -515,7 +548,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
-
+```
 
 #CappedSTO
 
@@ -523,6 +556,7 @@ event Unpause(_timestamp: UInt256)
 
 ## Methods
 
+```
 view function rate() => UInt256
 view function endTime() => UInt256
 view function cap() => UInt256
@@ -556,13 +590,15 @@ view function getTokensSold() => UInt256
 view function getPermissions() => undefined
 view function getSTODetails() => (UInt256, UInt256, UInt256, UInt256, UInt256, UInt256, UInt256, Boolean)
 
+```
 ## Events
 
+```
 event TokenPurchase(purchaser: Address, beneficiary: Address, value: UInt256, amount: UInt256)
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
-
+```
 
 #GeneralTransferManager
 
@@ -570,6 +606,7 @@ event Unpause(_timestamp: UInt256)
 
 ## Methods
 
+```
 view function allowAllBurnTransfers() => Boolean
 view function WHITELIST() => undefined
 view function allowAllWhitelistTransfers() => Boolean
@@ -600,8 +637,10 @@ function modifyWhitelistMulti(_investors: undefined, _fromTimes: UInt256[], _toT
 function modifyWhitelistSigned(_investor: Address, _fromTime: UInt256, _toTime: UInt256, _expiryTime: UInt256, _canBuyFromSTO: Boolean, _validFrom: UInt256, _validTo: UInt256, _v: UInt8, _r: undefined, _s: undefined) => void
 view function getPermissions() => undefined
 
+```
 ## Events
 
+```
 event LogChangeIssuanceAddress(_issuanceAddress: Address)
 event LogAllowAllTransfers(_allowAllTransfers: Boolean)
 event LogAllowAllWhitelistTransfers(_allowAllWhitelistTransfers: Boolean)
@@ -612,3 +651,4 @@ event LogModifyWhitelist(_investor: Address, _dateAdded: UInt256, _addedBy: Addr
 event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
+```
