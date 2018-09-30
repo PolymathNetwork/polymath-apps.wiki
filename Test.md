@@ -38,6 +38,7 @@ function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -89,6 +90,7 @@ function updateFromRegistry() => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -136,6 +138,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -183,6 +186,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -227,6 +231,7 @@ function verifyTransfer(: Address, _to: Address, : UInt256, : Boolean) => UInt8
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -274,6 +279,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -321,6 +327,7 @@ function verifyTransfer(: Address, _to: Address, _amount: UInt256, : Boolean) =>
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -368,6 +375,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -411,6 +419,7 @@ function takeFee(_amount: UInt256) => Boolean
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -503,6 +512,7 @@ function withdrawPoly(_amount: UInt256) => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -556,6 +566,7 @@ function updateFromRegistry() => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -616,6 +627,7 @@ function unpause() => void
 ```
 
 </details>
+
 ## Events
 
 ```ts
@@ -674,6 +686,7 @@ function verifyTransfer(_from: Address, _to: Address, : UInt256, : Boolean) => U
 ```
 
 </details>
+
 ## Events
 
 ```ts
