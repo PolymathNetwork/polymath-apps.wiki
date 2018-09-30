@@ -1,18 +1,30 @@
 # PolyToken
 
-*Description here*
+The POLY token's smart contract. Implements the ERC20 interface
 
 ## Methods
 
 ```ts
 /* == Read-Only methods == */
+// Amount of allowance approved by an `owner` to a `spender`
 function allowance(_owner: Address, _spender: Address) => UInt256
+// Gets the total amount of tokens for an address
 function balanceOf(_owner: Address) => balance: UInt256
+// Name of the token
+function name() => String
+// Token's symbol (POLY)
+function symbol() => String
+// Total amount of tokens that exist in the network
+function totalSupply() => UInt256
+
+
+
+```
+<details><summary>Other methods</summary>
+```ts
+/* == Read-Only methods == */
 function decimalFactor() => UInt256
 function decimals() => UInt8
-function name() => String
-function symbol() => String
-function totalSupply() => UInt256
 
 /* == Can mutate state == */
 function approve(_spender: Address, _value: UInt256) => Boolean
@@ -21,21 +33,26 @@ function increaseApproval(_spender: Address, _addedValue: UInt256) => Boolean
 function transfer(_to: Address, _value: UInt256) => Boolean
 function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 
-```
-## Events
+</details>## Events
 
 ```ts
-event Approval(owner: Address, spender: Address, value: UInt256)
-event Transfer(from: Address, to: Address, value: UInt256)
+
 
 ```
 
 # TickerRegistry
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function expiryLimit() => UInt256
@@ -62,26 +79,26 @@ function transferOwnership(_newOwner: Address) => void
 function unpause() => void
 function updateFromRegistry() => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogChangeExpiryLimit(_oldExpiry: UInt256, _newExpiry: UInt256)
-event LogChangePolyRegistrationFee(_oldFee: UInt256, _newFee: UInt256)
-event LogRegisterTicker(_owner: Address, _symbol: String, _name: String, _swarmHash: Bytes32, _timestamp: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
-event Pause(_timestammp: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
 
 # CappedSTOFactory
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -104,25 +121,26 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
-event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
-event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
-event LogGenerateModuleFromFactory(_module: Address, _moduleName: Bytes32, _moduleFactory: Address, _creator: Address, _timestamp: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
+
 
 ```
 
 # CountTransferManagerFactory
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -145,25 +163,26 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
-event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
-event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
-event LogGenerateModuleFromFactory(_module: Address, _moduleName: Bytes32, _moduleFactory: Address, _creator: Address, _timestamp: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
+
 
 ```
 
 # CountTransferManager
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function ADMIN() => Bytes32
@@ -183,22 +202,26 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(: Address, _to: Address, : UInt256, : Boolean) => UInt8
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogModifyHolderCount(_oldHolderCount: UInt256, _newHolderCount: UInt256)
-event Pause(_timestammp: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
 
 # IModuleFactory
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -221,25 +244,26 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
-event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
-event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
-event LogGenerateModuleFromFactory(_module: Address, _moduleName: Bytes32, _moduleFactory: Address, _creator: Address, _timestamp: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
+
 
 ```
 
 # PercentageTransferManager
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
@@ -262,23 +286,26 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(: Address, _to: Address, _amount: UInt256, : Boolean) => UInt8
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogModifyHolderPercentage(_oldHolderPercentage: UInt256, _newHolderPercentage: UInt256)
-event LogModifyWhitelist(_investor: Address, _dateAdded: UInt256, _addedBy: Address, _valid: Boolean)
-event Pause(_timestammp: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
 
 # PercentageTransferManagerFactory
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -301,25 +328,26 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogChangeFactorySetupFee(_oldSetupcost: UInt256, _newSetupCost: UInt256, _moduleFactory: Address)
-event LogChangeFactorySubscriptionFee(_oldSubscriptionCost: UInt256, _newMonthlySubscriptionCost: UInt256, _moduleFactory: Address)
-event LogChangeFactoryUsageFee(_oldUsageCost: UInt256, _newUsageCost: UInt256, _moduleFactory: Address)
-event LogGenerateModuleFromFactory(_module: Address, _moduleName: Bytes32, _moduleFactory: Address, _creator: Address, _timestamp: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
+
 
 ```
 
 # GeneralPermissionManager
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function CHANGE_PERMISSION() => Bytes32
@@ -338,21 +366,26 @@ function addPermission(_delegate: Address, _details: Bytes32) => void
 function changePermission(_delegate: Address, _module: Address, _perm: Bytes32, _valid: Boolean) => Boolean
 function takeFee(_amount: UInt256) => Boolean
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogAddPermission(_delegate: Address, _details: Bytes32, _timestamp: UInt256)
-event LogChangePermission(_delegate: Address, _module: Address, _perm: Bytes32, _valid: Boolean, _timestamp: UInt256)
+
 
 ```
 
 # SecurityToken
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function CHECKPOINT_KEY() => UInt8
@@ -420,35 +453,26 @@ function updateTokenDetails(_newTokenDetails: String) => void
 function verifyTransfer(_from: Address, _to: Address, _amount: UInt256) => Boolean
 function withdrawPoly(_amount: UInt256) => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event Approval(owner: Address, spender: Address, value: UInt256)
-event Burnt(_burner: Address, _value: UInt256)
-event LogChangeSTRAddress(_oldAddress: Address, _newAddress: Address)
-event LogCheckpointCreated(_checkpointId: UInt256, _timestamp: UInt256)
-event LogFinishMintingIssuer(_timestamp: UInt256)
-event LogFinishMintingSTO(_timestamp: UInt256)
-event LogFreezeTransfers(_freeze: Boolean, _timestamp: UInt256)
-event LogGranularityChanged(_oldGranularity: UInt256, _newGranularity: UInt256)
-event LogModuleAdded(_type: UInt8, _name: Bytes32, _moduleFactory: Address, _module: Address, _moduleCost: UInt256, _budget: UInt256, _timestamp: UInt256)
-event LogModuleBudgetChanged(_moduleType: UInt8, _module: Address, _budget: UInt256)
-event LogModuleRemoved(_type: UInt8, _module: Address, _timestamp: UInt256)
-event LogUpdateTokenDetails(_oldDetails: String, _newDetails: String)
-event Minted(to: Address, amount: UInt256)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
-event Transfer(from: Address, to: Address, value: UInt256)
+
 
 ```
 
 # SecurityTokenRegistry
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function getSecurityTokenAddress(_symbol: String) => Address
@@ -477,26 +501,26 @@ function transferOwnership(_newOwner: Address) => void
 function unpause() => void
 function updateFromRegistry() => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogAddCustomSecurityToken(_name: String, _symbol: String, _securityToken: Address, _addedAt: UInt256)
-event LogChangePolyRegistrationFee(_oldFee: UInt256, _newFee: UInt256)
-event LogNewSecurityToken(_ticker: String, _securityTokenAddress: Address, _owner: Address)
-event OwnershipRenounced(previousOwner: Address)
-event OwnershipTransferred(previousOwner: Address, newOwner: Address)
-event Pause(_timestammp: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
 
 # CappedSTO
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
@@ -532,22 +556,26 @@ function reclaimERC20(_tokenContract: Address) => void
 function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 
-```
-## Events
+</details>## Events
 
 ```ts
-event Pause(_timestammp: UInt256)
-event TokenPurchase(purchaser: Address, beneficiary: Address, value: UInt256, amount: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
 
 # GeneralTransferManager
 
-*Description here*
+*TODO: Add description*
 
 ## Methods
 
+```ts
+
+
+
+
+```
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
@@ -581,18 +609,9 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(_from: Address, _to: Address, : UInt256, : Boolean) => UInt8
 
-```
-## Events
+</details>## Events
 
 ```ts
-event LogAllowAllBurnTransfers(_allowAllBurnTransfers: Boolean)
-event LogAllowAllTransfers(_allowAllTransfers: Boolean)
-event LogAllowAllWhitelistIssuances(_allowAllWhitelistIssuances: Boolean)
-event LogAllowAllWhitelistTransfers(_allowAllWhitelistTransfers: Boolean)
-event LogChangeIssuanceAddress(_issuanceAddress: Address)
-event LogChangeSigningAddress(_signingAddress: Address)
-event LogModifyWhitelist(_investor: Address, _dateAdded: UInt256, _addedBy: Address, _fromTime: UInt256, _toTime: UInt256, _expiryTime: UInt256, _canBuyFromSTO: Boolean)
-event Pause(_timestammp: UInt256)
-event Unpause(_timestamp: UInt256)
+
 
 ```
