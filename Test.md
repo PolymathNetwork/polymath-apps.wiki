@@ -22,6 +22,7 @@ function totalSupply() => UInt256
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function decimalFactor() => UInt256
@@ -58,6 +59,7 @@ function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function expiryLimit() => UInt256
@@ -108,6 +110,7 @@ function updateFromRegistry() => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -154,6 +157,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -200,6 +204,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function ADMIN() => Bytes32
@@ -243,6 +248,7 @@ function verifyTransfer(: Address, _to: Address, : UInt256, : Boolean) => UInt8
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -289,6 +295,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
@@ -335,6 +342,7 @@ function verifyTransfer(: Address, _to: Address, _amount: UInt256, : Boolean) =>
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function getDescription() => String
@@ -381,6 +389,7 @@ function transferOwnership(_newOwner: Address) => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function CHANGE_PERMISSION() => Bytes32
@@ -423,6 +432,7 @@ function takeFee(_amount: UInt256) => Boolean
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function CHECKPOINT_KEY() => UInt8
@@ -514,6 +524,7 @@ function withdrawPoly(_amount: UInt256) => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function getSecurityTokenAddress(_symbol: String) => Address
@@ -566,6 +577,7 @@ function updateFromRegistry() => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
@@ -625,6 +637,7 @@ function unpause() => void
 ```
 
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function FEE_ADMIN() => Bytes32
