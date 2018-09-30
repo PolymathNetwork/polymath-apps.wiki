@@ -17,7 +17,11 @@ function symbol() => String
 // Total amount of tokens that exist in the network
 function totalSupply() => UInt256
 
-
+/* == Can mutate state == */
+// Sets allowance for a `spender`
+function approve(_spender: Address, _value: UInt256) => Boolean
+// Transfers tokens to an address
+function transfer(_to: Address, _value: UInt256) => Boolean
 
 ```
 
@@ -29,10 +33,8 @@ function decimalFactor() => UInt256
 function decimals() => UInt8
 
 /* == Can mutate state == */
-function approve(_spender: Address, _value: UInt256) => Boolean
 function decreaseApproval(_spender: Address, _subtractedValue: UInt256) => Boolean
 function increaseApproval(_spender: Address, _addedValue: UInt256) => Boolean
-function transfer(_to: Address, _value: UInt256) => Boolean
 function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 
 ```
