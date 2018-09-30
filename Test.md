@@ -21,6 +21,7 @@ function totalSupply() => UInt256
 
 ```
 <details><summary>Other methods</summary>
+
 ```ts
 /* == Read-Only methods == */
 function decimalFactor() => UInt256
@@ -33,7 +34,9 @@ function increaseApproval(_spender: Address, _addedValue: UInt256) => Boolean
 function transfer(_to: Address, _value: UInt256) => Boolean
 function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 
-</details>## Events
+</details>
+
+## Events
 
 ```ts
 
