@@ -1,4 +1,4 @@
-#PolyToken
+# PolyToken
 
 *Description here*
 
@@ -30,7 +30,7 @@ event Transfer(from: Address, to: Address, value: UInt256)
 
 ```
 
-#TickerRegistry
+# TickerRegistry
 
 *Description here*
 
@@ -76,7 +76,7 @@ event Unpause(_timestamp: UInt256)
 
 ```
 
-#CappedSTOFactory
+# CappedSTOFactory
 
 *Description here*
 
@@ -117,7 +117,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ```
 
-#CountTransferManagerFactory
+# CountTransferManagerFactory
 
 *Description here*
 
@@ -158,7 +158,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ```
 
-#CountTransferManager
+# CountTransferManager
 
 *Description here*
 
@@ -193,7 +193,7 @@ event Unpause(_timestamp: UInt256)
 
 ```
 
-#IModuleFactory
+# IModuleFactory
 
 *Description here*
 
@@ -234,7 +234,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ```
 
-#PercentageTransferManager
+# PercentageTransferManager
 
 *Description here*
 
@@ -273,7 +273,7 @@ event Unpause(_timestamp: UInt256)
 
 ```
 
-#PercentageTransferManagerFactory
+# PercentageTransferManagerFactory
 
 *Description here*
 
@@ -314,7 +314,7 @@ event OwnershipTransferred(previousOwner: Address, newOwner: Address)
 
 ```
 
-#GeneralPermissionManager
+# GeneralPermissionManager
 
 *Description here*
 
@@ -347,7 +347,7 @@ event LogChangePermission(_delegate: Address, _module: Address, _perm: Bytes32, 
 
 ```
 
-#SecurityToken
+# SecurityToken
 
 *Description here*
 
@@ -443,7 +443,7 @@ event Transfer(from: Address, to: Address, value: UInt256)
 
 ```
 
-#SecurityTokenRegistry
+# SecurityTokenRegistry
 
 *Description here*
 
@@ -491,7 +491,7 @@ event Unpause(_timestamp: UInt256)
 
 ```
 
-#CappedSTO
+# CappedSTO
 
 *Description here*
 
@@ -542,7 +542,7 @@ event Unpause(_timestamp: UInt256)
 
 ```
 
-#GeneralTransferManager
+# GeneralTransferManager
 
 *Description here*
 
