@@ -20,8 +20,8 @@ function totalSupply() => UInt256
 
 
 ```
-<details><summary>Other methods</summary>
 
+<details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
 function decimalFactor() => UInt256
@@ -34,8 +34,9 @@ function increaseApproval(_spender: Address, _addedValue: UInt256) => Boolean
 function transfer(_to: Address, _value: UInt256) => Boolean
 function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 
-</details>
+```
 
+</details>
 ## Events
 
 ```ts
@@ -55,6 +56,7 @@ function transferFrom(_from: Address, _to: Address, _value: UInt256) => Boolean
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -82,7 +84,10 @@ function transferOwnership(_newOwner: Address) => void
 function unpause() => void
 function updateFromRegistry() => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -101,6 +106,7 @@ function updateFromRegistry() => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -124,7 +130,10 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -143,6 +152,7 @@ function transferOwnership(_newOwner: Address) => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -166,7 +176,10 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -185,6 +198,7 @@ function transferOwnership(_newOwner: Address) => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -205,7 +219,10 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(: Address, _to: Address, : UInt256, : Boolean) => UInt8
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -224,6 +241,7 @@ function verifyTransfer(: Address, _to: Address, : UInt256, : Boolean) => UInt8
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -247,7 +265,10 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -266,6 +287,7 @@ function transferOwnership(_newOwner: Address) => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -289,7 +311,10 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(: Address, _to: Address, _amount: UInt256, : Boolean) => UInt8
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -308,6 +333,7 @@ function verifyTransfer(: Address, _to: Address, _amount: UInt256, : Boolean) =>
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -331,7 +357,10 @@ function deploy(_data: Bytes) => Address
 function renounceOwnership() => void
 function transferOwnership(_newOwner: Address) => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -350,6 +379,7 @@ function transferOwnership(_newOwner: Address) => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -369,7 +399,10 @@ function addPermission(_delegate: Address, _details: Bytes32) => void
 function changePermission(_delegate: Address, _module: Address, _perm: Bytes32, _valid: Boolean) => Boolean
 function takeFee(_amount: UInt256) => Boolean
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -388,6 +421,7 @@ function takeFee(_amount: UInt256) => Boolean
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -456,7 +490,10 @@ function updateTokenDetails(_newTokenDetails: String) => void
 function verifyTransfer(_from: Address, _to: Address, _amount: UInt256) => Boolean
 function withdrawPoly(_amount: UInt256) => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -475,6 +512,7 @@ function withdrawPoly(_amount: UInt256) => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -504,7 +542,10 @@ function transferOwnership(_newOwner: Address) => void
 function unpause() => void
 function updateFromRegistry() => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -523,6 +564,7 @@ function updateFromRegistry() => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -559,7 +601,10 @@ function reclaimERC20(_tokenContract: Address) => void
 function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
@@ -578,6 +623,7 @@ function unpause() => void
 
 
 ```
+
 <details><summary>Other methods</summary>
 ```ts
 /* == Read-Only methods == */
@@ -612,7 +658,10 @@ function takeFee(_amount: UInt256) => Boolean
 function unpause() => void
 function verifyTransfer(_from: Address, _to: Address, : UInt256, : Boolean) => UInt8
 
-</details>## Events
+```
+
+</details>
+## Events
 
 ```ts
 
