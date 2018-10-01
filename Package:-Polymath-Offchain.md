@@ -217,8 +217,8 @@ Otherwise it is
 {
   status: 'ok',
   data: {
-    typedName: <typed message>,
-    code: <random verification code>
+    typedName: string, // typed message to sign
+    code: string // random verification code to sign
   }
 }
 ```
@@ -273,8 +273,8 @@ will contain the client's email and name, signaling the dApps to allow access.
 {
   status: 'ok',
   data: {
-    name: <name of the user>
-    email: <email address of the user>
+    name: string, // name of the user
+    email: string // email address of the user
   }
 }
 ```
