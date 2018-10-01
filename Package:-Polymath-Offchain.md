@@ -5,7 +5,7 @@ This package implements a NodeJS service that handles operations and data stored
 *Completed features:*
 
   - Handles authentication by generating random codes which the user has to sign
-  - Pairs the users email address to his ethereum address via email confirmation
+  - Pairs the user's email address to his ethereum address via email confirmation
   - Sends emails to providers in the Polymath ecosystem when issuers apply for their services
   - Sends emails to issuers when certain key transactions regarding their Security Token are completed
 
