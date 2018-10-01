@@ -1,3 +1,3 @@
 # Polymath Apps Wiki
 
-_Pending..._
+This wiki contains information about the `polymath-apps` repository and other related topics.
