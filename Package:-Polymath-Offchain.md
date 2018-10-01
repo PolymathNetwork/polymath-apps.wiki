@@ -521,7 +521,7 @@ The service implements the following react components to render the emails it se
 
 ### EmailWrapper
 
-Email header and footer that wrapps every other email component.
+Email header and footer that wraps every other email component.
 
 ### AccountConfirmation
 
