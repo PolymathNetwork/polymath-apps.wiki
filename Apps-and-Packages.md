@@ -8,7 +8,7 @@ Starting on September 2018, we began migrating to a monorepo structure using [Ya
 Index:
 * [@polymathnetwork/issuer][#issuer] (Webapp): App for creating, configuring and issuing Security Tokens. 
 * [@polymathnetwork/investor][#investor] (Webapp): Template project for issuers to host their own page to offer their STO. Right now it is expected that the user clones the repository and sets it up.
-* [@polymathnetwork/offchain][#offchain] (Service): Deals with processes done outside the blockchain. Right now, mailing mostly.
+* [@polymathnetwork/offchain](https://github.com/PolymathNetwork/polymath-apps/wiki/Package:-Polymath-Offchain)[#offchain] (Service): Deals with processes done outside the blockchain. Right now, mailing mostly.
 * [@polymathnetwork/js][#js] (NPM package): Utility package that attempts to simplify interaction with the Smart Contracts. It is right now working as a web3.js wrapper.
 * [@polymathnetwork/ui][#ui] (Package): It seems to have been originally intended to store shared React Components, current state though
 is tightly coupled with [issuer][#issuer].
