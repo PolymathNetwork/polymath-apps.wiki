@@ -1,4 +1,4 @@
-**Note: This package is actually an app template.
+**Note: This package is intended to be used as an app template.
 We have intentions of turning this into an actual utility app that anyone can use to setup an investor app.**
 
 # Package's Concerns
