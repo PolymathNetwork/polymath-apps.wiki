@@ -242,7 +242,7 @@ If the request body is invalid, the response is
 ```javascript
 {
   status: 'error',
-  data: 'Invalid request body
+  data: 'Invalid request body'
 }
 ```
 
@@ -314,7 +314,7 @@ If the request body is invalid, the response is
 ```javascript
 {
   status: 'error',
-  data: 'Invalid request body
+  data: 'Invalid request body'
 }
 ```
 
@@ -364,7 +364,7 @@ If the request body is invalid, the response is
 ```javascript
 {
   status: 'error',
-  data: 'Invalid request body
+  data: 'Invalid request body'
 }
 ```
 
@@ -419,7 +419,7 @@ If the request body is invalid, the response is
 ```javascript
 {
   status: 'error',
-  data: 'Invalid request body
+  data: 'Invalid request body'
 }
 ```
 
