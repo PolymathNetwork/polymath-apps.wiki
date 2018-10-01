@@ -198,7 +198,7 @@ The service exposes a variety of endpoints for the dApps to comunicate with it
 
 The following endpoints handle authentication and signing
 
-#### GET `/auth/:address`
+#### GET `/verification-code/:address`
 
 Auth setup route. The client provides his Ethereum address as a route parameter. A random code is assigned to the address for signing and is returned to the client in a JSON along with the typed message he has to sign.
 
