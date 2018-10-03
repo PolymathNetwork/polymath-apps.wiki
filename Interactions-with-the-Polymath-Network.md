@@ -1,13 +1,4 @@
-A high-level description of how the different interactions with the Polymath Network.
-
-# Polymath
-Polymath is composed of two big parts:
-  * **[Back-end][polymath-core]:** [Smart contracts][smart-contract] on the [Ethereum](https://ethereum.org/) network which implement Polymath's proposed standard called [ST-20][st-20].
-  * **[Front-end][polymath-apps]:** WebApps and services that interact with the back-end.
-
-**The Back-end** lives inside the [polymath-core][polymath-core] repository, which holds all the smart contracts that implement the logic of the network.
-
-**The Front-end** is a group of web apps and services that exist outside of the blockchain, their main goal is to provide a way to interact with the back-end. Theoretically speaking, one could completely avoid using the front-end and still be able to fully interact with the back-end. For instance, [check this article](https://polymath.zendesk.com/hc/en-us/articles/360008710753-Manually-Creating-a-Security-Token-with-MyEtherWallet) explaining how to do this from [My Ether Wallet](https://www.myetherwallet.com/) (note that the article explains the steps after the ticker has been reserved, but even this can be done manually).
+A high-level description of how the main interactions with the Polymath Network.
 
 These are the main interactions with the Polymath Network:
 * [Authenticating](#authenticating)
