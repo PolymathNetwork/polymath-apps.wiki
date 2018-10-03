@@ -1,6 +1,8 @@
+# Interactions with the Polymath Network
 A high-level description of how the main interactions with the Polymath Network.
 
-These are the main interactions with the Polymath Network:
+
+**These are the main interactions with the Polymath Network:**
 * [Authenticating](#authenticating)
 * [Creating and Issuing a Security Token (ST)](#creating-and-issuing-a-security-token)
 
