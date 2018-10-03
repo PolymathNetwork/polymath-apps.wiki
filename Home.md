@@ -16,6 +16,7 @@ Polymath is composed of two big parts:
 * [Interactions with the Polymath Network](https://github.com/PolymathNetwork/polymath-apps/wiki/Interactions-with-the-Polymath-Network): Descriptions of the interactions users perform with the network through our apps.
 * [Smart Contracts](https://github.com/PolymathNetwork/polymath-apps/wiki/Smart-Contracts): A detailed description of the public methods and properties of the Smart Contracts
 * [Apps and Packages](https://github.com/PolymathNetwork/polymath-apps/wiki/Apps-and-Packages): A list of the different packages that live in this repository
+* [General Knowledge](https://github.com/PolymathNetwork/polymath-apps/wiki/General-Knowledge): General information about the Ethereum, and Development for the Ethereum Network.
 
 
 [polymath-core]: https://github.com/PolymathNetwork/polymath-core
