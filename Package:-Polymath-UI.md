@@ -7,9 +7,9 @@ This package holds shared UI components, helpers, reducers and actions used by o
 
 It exports React components, actions, reducers, images and styles.
 
-# Modules
+# Components
 
-*Note: Since this package will change, only the most relevant modules for this stage are described in this document*
+*Note: Since this package will change, only the Redux components are described in this document*
 
 ## EthNetworkWrapper
 Component that will only render its children once the client is connected to the network. It also contains actions and reducers associated with tracking the network's state.
