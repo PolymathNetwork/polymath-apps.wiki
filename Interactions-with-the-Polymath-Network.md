@@ -1,4 +1,3 @@
-# Interactions with the Polymath Network
 A high-level description of how the main interactions with the Polymath Network.
 
 
