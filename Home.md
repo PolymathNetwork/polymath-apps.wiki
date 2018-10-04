@@ -14,7 +14,7 @@ Polymath is composed of two big parts:
 # This Wiki's Sections
 
 * [Interactions with the Polymath Network](https://github.com/PolymathNetwork/polymath-apps/wiki/Interactions-with-the-Polymath-Network): Descriptions of the interactions users perform with the network through our apps.
-* [Smart Contracts](https://github.com/PolymathNetwork/polymath-apps/wiki/Smart-Contracts): A detailed description of the public methods and properties of the Smart Contracts
+* [Smart Contracts][smart-contract]: A detailed description of the public methods and properties of the Smart Contracts
 * [Apps and Packages](https://github.com/PolymathNetwork/polymath-apps/wiki/Apps-and-Packages): A list of the different packages that live in this repository
 * [General Knowledge](https://github.com/PolymathNetwork/polymath-apps/wiki/General-Knowledge): General information about the Ethereum, and Development for the Ethereum Network.
 
@@ -23,6 +23,6 @@ Polymath is composed of two big parts:
 [polymath-apps]: https://github.com/PolymathNetwork/polymath-apps
 [st-20]: https://github.com/PolymathNetwork/polymath-core#the-st-20-interface
 [erc-20]: https://theethereum.wiki/w/index.php/ERC20_Token_Standard
-[smart-contract]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#smart-contract
+[smart-contract]: https://github.com/PolymathNetwork/polymath-apps/wiki/Smart-Contracts
 [sto]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#sto
 [security token]: https://github.com/PolymathNetwork/polymath-apps/wiki/Glossary#security-token
