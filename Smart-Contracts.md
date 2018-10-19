@@ -227,7 +227,13 @@ STO.
 ## Methods
 
 ```ts
-
+/* == Read-Only methods == */
+// The amount of POLY required to setup a token with this module
+function setupCost() => UInt256
+function getName() => Bytes32
+function getSetupCost() => UInt256
+function getVersion() => String
+function owner() => Address
 
 
 
@@ -242,18 +248,13 @@ function description() => String
 function getDescription() => String
 function getInstructions() => String
 function getLowerSTVersionBounds() => UInt8[]
-function getName() => Bytes32
-function getSetupCost() => UInt256
 function getTags() => Bytes32[]
 function getTitle() => String
 function getTypes() => UInt8[]
 function getUpperSTVersionBounds() => UInt8[]
-function getVersion() => String
 function monthlySubscriptionCost() => UInt256
 function name() => Bytes32
-function owner() => Address
 function polyToken() => Address
-function setupCost() => UInt256
 function title() => String
 function usageCost() => UInt256
 function version() => String
