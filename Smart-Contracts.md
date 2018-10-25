@@ -980,3 +980,56 @@ event Pause(_timestammp: UInt256)
 event Unpause(_timestamp: UInt256)
 
 ```
+
+# ISTO
+
+*TODO: Add description*
+
+## Methods
+
+```ts
+
+
+
+
+```
+
+<details><summary>Other methods</summary>
+
+```ts
+/* == Read-Only methods == */
+function FEE_ADMIN() => Bytes32
+function endTime() => UInt256
+function factory() => Address
+function fundRaiseTypes(: UInt8) => Boolean
+function fundsRaised(: UInt8) => UInt256
+function getPermissions() => Bytes32[]
+function getRaised(_fundRaiseType: UInt8) => UInt256
+function getTokensSold() => UInt256
+function investorCount() => UInt256
+function paused() => Boolean
+function pausedTime() => UInt256
+function polyToken() => Address
+function securityToken() => Address
+function startTime() => UInt256
+function totalTokensSold() => UInt256
+function wallet() => Address
+
+/* == Can mutate state == */
+function pause() => void
+function reclaimERC20(_tokenContract: Address) => void
+function takeFee(_amount: UInt256) => Boolean
+function unpause() => void
+
+```
+
+</details>
+
+## Events
+
+```ts
+event Pause(_timestammp: UInt256)
+event SetFundRaiseTypes(_fundRaiseTypes: UInt8[])
+event Unpause(_timestamp: UInt256)
+
+```
