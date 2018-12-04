@@ -537,6 +537,7 @@ The service implements the following react components to render the emails it se
 
 Email header and footer that wraps every other email component.
 
+
 ### AccountConfirmation
 
 Email that is sent to an issuer for email verification.
