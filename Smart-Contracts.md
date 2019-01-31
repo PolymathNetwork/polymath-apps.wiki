@@ -1,3 +1,5 @@
+**NOTE (Jan 31st): [A new repository](https://github.com/PolymathNetwork/polymath-contract-wrappers) is being worked to interact with the smart contracts.
+
 # PolymathRegistry
 
 Registry that holds addresses for other smart contracts
